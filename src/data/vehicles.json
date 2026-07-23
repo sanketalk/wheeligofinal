@@ -1,0 +1,1047 @@
+[
+  {
+    "id": "v1784824415537",
+    "slug": "honda-city",
+    "name": "Honda City Grey",
+    "brand": "Honda",
+    "category": "sedan",
+    "tagline": "A great vehicle",
+    "description": "Honda City",
+    "images": [
+      "/uploads/vehicle-1784824415521-634029530.jpg"
+    ],
+    "specs": {
+      "seatingCapacity": 5,
+      "transmission": "Manual",
+      "fuelType": "Petrol",
+      "airbags": 2,
+      "engineCapacity": "1.5L",
+      "power": "100 BHP",
+      "mileage": "15 km/l",
+      "bootSpace": "400 L",
+      "groundClearance": "170 mm",
+      "driveType": "FWD"
+    },
+    "features": {
+      "safety": [],
+      "comfort": [],
+      "technology": [],
+      "exterior": []
+    },
+    "pricing": {
+      "perDay": 1800,
+      "perWeek": 10800,
+      "perMonth": 36000,
+      "securityDeposit": 5000,
+      "excessKmCharge": 10,
+      "freeKmPerDay": 250
+    },
+    "policies": {
+      "fuelPolicy": "Same-to-same fuel level",
+      "insuranceIncluded": true,
+      "insuranceDetails": "Basic included",
+      "cancellationPolicy": "Free up to 24h",
+      "lateFeePerHour": 300,
+      "minimumAge": 21,
+      "documentsRequired": [
+        "License",
+        "ID"
+      ]
+    },
+    "rating": 5,
+    "reviewCount": 0,
+    "isPopular": true,
+    "isNew": true,
+    "year": 2026
+  },
+  {
+    "id": "v1784826353589",
+    "slug": "toyota-urban-cruiser",
+    "name": "Toyota Urban Cruiser",
+    "brand": "Toyota",
+    "category": "suv",
+    "tagline": "A great vehicle",
+    "description": "Toyota Urban Cruiser",
+    "images": [
+      "/uploads/vehicle-1784826353516-700122351.jpg"
+    ],
+    "specs": {
+      "seatingCapacity": 5,
+      "transmission": "Manual",
+      "fuelType": "Petrol",
+      "airbags": 2,
+      "engineCapacity": "1.5L",
+      "power": "100 BHP",
+      "mileage": "15 km/l",
+      "bootSpace": "400 L",
+      "groundClearance": "170 mm",
+      "driveType": "FWD"
+    },
+    "features": {
+      "safety": [],
+      "comfort": [],
+      "technology": [],
+      "exterior": []
+    },
+    "pricing": {
+      "perDay": 2000,
+      "perWeek": 12000,
+      "perMonth": 40000,
+      "securityDeposit": 5000,
+      "excessKmCharge": 10,
+      "freeKmPerDay": 250
+    },
+    "policies": {
+      "fuelPolicy": "Same-to-same fuel level",
+      "insuranceIncluded": true,
+      "insuranceDetails": "Basic included",
+      "cancellationPolicy": "Free up to 24h",
+      "lateFeePerHour": 300,
+      "minimumAge": 21,
+      "documentsRequired": [
+        "License",
+        "ID"
+      ]
+    },
+    "rating": 5,
+    "reviewCount": 0,
+    "isPopular": true,
+    "isNew": true,
+    "year": 2026
+  },
+  {
+    "id": "v1784826550414",
+    "slug": "honda-amaze-new-shape",
+    "name": "Honda amaze new shape",
+    "brand": "Honda",
+    "category": "sedan",
+    "tagline": "A great vehicle",
+    "description": "Honda amaze new shape",
+    "images": [
+      "/uploads/vehicle-1784826550366-778315286.jpg"
+    ],
+    "specs": {
+      "seatingCapacity": 5,
+      "transmission": "Manual",
+      "fuelType": "Petrol",
+      "airbags": 2,
+      "engineCapacity": "1.5L",
+      "power": "100 BHP",
+      "mileage": "15 km/l",
+      "bootSpace": "400 L",
+      "groundClearance": "170 mm",
+      "driveType": "FWD"
+    },
+    "features": {
+      "safety": [],
+      "comfort": [],
+      "technology": [],
+      "exterior": []
+    },
+    "pricing": {
+      "perDay": 2000,
+      "perWeek": 12000,
+      "perMonth": 40000,
+      "securityDeposit": 5000,
+      "excessKmCharge": 10,
+      "freeKmPerDay": 250
+    },
+    "policies": {
+      "fuelPolicy": "Same-to-same fuel level",
+      "insuranceIncluded": true,
+      "insuranceDetails": "Basic included",
+      "cancellationPolicy": "Free up to 24h",
+      "lateFeePerHour": 300,
+      "minimumAge": 21,
+      "documentsRequired": [
+        "License",
+        "ID"
+      ]
+    },
+    "rating": 5,
+    "reviewCount": 0,
+    "isPopular": true,
+    "isNew": true,
+    "year": 2026
+  },
+  {
+    "id": "v1784826835245",
+    "slug": "hyundai-exter-2025-model",
+    "name": "Hyundai Exter 2025 model",
+    "brand": "Hyundai",
+    "category": "suv",
+    "tagline": "A great vehicle",
+    "description": "Hyundai Exter 2025 model",
+    "images": [
+      "/uploads/vehicle-1784826835203-433624519.jpg"
+    ],
+    "specs": {
+      "seatingCapacity": 5,
+      "transmission": "Manual",
+      "fuelType": "Petrol",
+      "airbags": 2,
+      "engineCapacity": "1.5L",
+      "power": "100 BHP",
+      "mileage": "15 km/l",
+      "bootSpace": "400 L",
+      "groundClearance": "170 mm",
+      "driveType": "FWD"
+    },
+    "features": {
+      "safety": [],
+      "comfort": [],
+      "technology": [],
+      "exterior": []
+    },
+    "pricing": {
+      "perDay": 2500,
+      "perWeek": 15000,
+      "perMonth": 50000,
+      "securityDeposit": 5000,
+      "excessKmCharge": 10,
+      "freeKmPerDay": 250
+    },
+    "policies": {
+      "fuelPolicy": "Same-to-same fuel level",
+      "insuranceIncluded": true,
+      "insuranceDetails": "Basic included",
+      "cancellationPolicy": "Free up to 24h",
+      "lateFeePerHour": 300,
+      "minimumAge": 21,
+      "documentsRequired": [
+        "License",
+        "ID"
+      ]
+    },
+    "rating": 5,
+    "reviewCount": 0,
+    "isPopular": true,
+    "isNew": true,
+    "year": 2026
+  },
+  {
+    "id": "v1784827123557",
+    "slug": "jaguar-xf",
+    "name": "Jaguar XF",
+    "brand": "Jaguar ",
+    "category": "luxury",
+    "tagline": "A great vehicle",
+    "description": "Jaguar ",
+    "images": [
+      "/uploads/vehicle-1784827123544-719446227.jpg"
+    ],
+    "specs": {
+      "seatingCapacity": 5,
+      "transmission": "Automatic",
+      "fuelType": "Diesel",
+      "airbags": 2,
+      "engineCapacity": "1.5L",
+      "power": "100 BHP",
+      "mileage": "15 km/l",
+      "bootSpace": "400 L",
+      "groundClearance": "170 mm",
+      "driveType": "FWD"
+    },
+    "features": {
+      "safety": [],
+      "comfort": [],
+      "technology": [],
+      "exterior": []
+    },
+    "pricing": {
+      "perDay": 8000,
+      "perWeek": 48000,
+      "perMonth": 160000,
+      "securityDeposit": 5000,
+      "excessKmCharge": 10,
+      "freeKmPerDay": 250
+    },
+    "policies": {
+      "fuelPolicy": "Same-to-same fuel level",
+      "insuranceIncluded": true,
+      "insuranceDetails": "Basic included",
+      "cancellationPolicy": "Free up to 24h",
+      "lateFeePerHour": 300,
+      "minimumAge": 21,
+      "documentsRequired": [
+        "License",
+        "ID"
+      ]
+    },
+    "rating": 5,
+    "reviewCount": 0,
+    "isPopular": false,
+    "isNew": true,
+    "year": 2026
+  },
+  {
+    "id": "v1784827297362",
+    "slug": "kia-seltos",
+    "name": "Kia Seltos",
+    "brand": "Kia",
+    "category": "suv",
+    "tagline": "A great vehicle",
+    "description": "Kia Seltos",
+    "images": [
+      "/uploads/vehicle-1784827297350-264816082.jpg"
+    ],
+    "specs": {
+      "seatingCapacity": 5,
+      "transmission": "Manual",
+      "fuelType": "Petrol",
+      "airbags": 2,
+      "engineCapacity": "1.5L",
+      "power": "100 BHP",
+      "mileage": "15 km/l",
+      "bootSpace": "400 L",
+      "groundClearance": "170 mm",
+      "driveType": "FWD"
+    },
+    "features": {
+      "safety": [],
+      "comfort": [],
+      "technology": [],
+      "exterior": []
+    },
+    "pricing": {
+      "perDay": 3500,
+      "perWeek": 21000,
+      "perMonth": 70000,
+      "securityDeposit": 5000,
+      "excessKmCharge": 10,
+      "freeKmPerDay": 250
+    },
+    "policies": {
+      "fuelPolicy": "Same-to-same fuel level",
+      "insuranceIncluded": true,
+      "insuranceDetails": "Basic included",
+      "cancellationPolicy": "Free up to 24h",
+      "lateFeePerHour": 300,
+      "minimumAge": 21,
+      "documentsRequired": [
+        "License",
+        "ID"
+      ]
+    },
+    "rating": 5,
+    "reviewCount": 0,
+    "isPopular": true,
+    "isNew": true,
+    "year": 2026
+  },
+  {
+    "id": "v1784827426057",
+    "slug": "mahindra-xuv-500",
+    "name": "Mahindra XUV 500",
+    "brand": "Mahindra",
+    "category": "suv",
+    "tagline": "A great vehicle",
+    "description": "Mahindra XUV 500",
+    "images": [
+      "/uploads/vehicle-1784827426040-178535680.jpg"
+    ],
+    "specs": {
+      "seatingCapacity": 7,
+      "transmission": "Manual",
+      "fuelType": "Diesel",
+      "airbags": 2,
+      "engineCapacity": "1.5L",
+      "power": "100 BHP",
+      "mileage": "15 km/l",
+      "bootSpace": "400 L",
+      "groundClearance": "170 mm",
+      "driveType": "FWD"
+    },
+    "features": {
+      "safety": [],
+      "comfort": [],
+      "technology": [],
+      "exterior": []
+    },
+    "pricing": {
+      "perDay": 3500,
+      "perWeek": 21000,
+      "perMonth": 70000,
+      "securityDeposit": 5000,
+      "excessKmCharge": 10,
+      "freeKmPerDay": 250
+    },
+    "policies": {
+      "fuelPolicy": "Same-to-same fuel level",
+      "insuranceIncluded": true,
+      "insuranceDetails": "Basic included",
+      "cancellationPolicy": "Free up to 24h",
+      "lateFeePerHour": 300,
+      "minimumAge": 21,
+      "documentsRequired": [
+        "License",
+        "ID"
+      ]
+    },
+    "rating": 5,
+    "reviewCount": 0,
+    "isPopular": true,
+    "isNew": true,
+    "year": 2026
+  },
+  {
+    "id": "v1784827558998",
+    "slug": "mahindra-thar",
+    "name": "Mahindra Thar grey",
+    "brand": "Mahindra",
+    "category": "suv",
+    "tagline": "A great vehicle",
+    "description": "Mahindra Thar",
+    "images": [
+      "/uploads/vehicle-1784827558655-580277083.jpg"
+    ],
+    "specs": {
+      "seatingCapacity": 4,
+      "transmission": "Automatic",
+      "fuelType": "Petrol",
+      "airbags": 2,
+      "engineCapacity": "1.5L",
+      "power": "100 BHP",
+      "mileage": "15 km/l",
+      "bootSpace": "400 L",
+      "groundClearance": "170 mm",
+      "driveType": "FWD"
+    },
+    "features": {
+      "safety": [],
+      "comfort": [],
+      "technology": [],
+      "exterior": []
+    },
+    "pricing": {
+      "perDay": 4500,
+      "perWeek": 27000,
+      "perMonth": 90000,
+      "securityDeposit": 5000,
+      "excessKmCharge": 10,
+      "freeKmPerDay": 250
+    },
+    "policies": {
+      "fuelPolicy": "Same-to-same fuel level",
+      "insuranceIncluded": true,
+      "insuranceDetails": "Basic included",
+      "cancellationPolicy": "Free up to 24h",
+      "lateFeePerHour": 300,
+      "minimumAge": 21,
+      "documentsRequired": [
+        "License",
+        "ID"
+      ]
+    },
+    "rating": 5,
+    "reviewCount": 0,
+    "isPopular": false,
+    "isNew": true,
+    "year": 2026
+  },
+  {
+    "id": "v1784827774566",
+    "slug": "mahindra-thar-roxx",
+    "name": "Mahindra Thar Roxx",
+    "brand": "Mahindra",
+    "category": "suv",
+    "tagline": "A great vehicle",
+    "description": "Mahindra Thar Roxx",
+    "images": [
+      "/uploads/vehicle-1784827774552-923387863.jpg"
+    ],
+    "specs": {
+      "seatingCapacity": 5,
+      "transmission": "Manual",
+      "fuelType": "Diesel",
+      "airbags": 2,
+      "engineCapacity": "1.5L",
+      "power": "100 BHP",
+      "mileage": "15 km/l",
+      "bootSpace": "400 L",
+      "groundClearance": "170 mm",
+      "driveType": "FWD"
+    },
+    "features": {
+      "safety": [],
+      "comfort": [],
+      "technology": [],
+      "exterior": []
+    },
+    "pricing": {
+      "perDay": 7500,
+      "perWeek": 45000,
+      "perMonth": 150000,
+      "securityDeposit": 5000,
+      "excessKmCharge": 10,
+      "freeKmPerDay": 250
+    },
+    "policies": {
+      "fuelPolicy": "Same-to-same fuel level",
+      "insuranceIncluded": true,
+      "insuranceDetails": "Basic included",
+      "cancellationPolicy": "Free up to 24h",
+      "lateFeePerHour": 300,
+      "minimumAge": 21,
+      "documentsRequired": [
+        "License",
+        "ID"
+      ]
+    },
+    "rating": 5,
+    "reviewCount": 0,
+    "isPopular": true,
+    "isNew": true,
+    "year": 2026
+  },
+  {
+    "id": "v1784827969811",
+    "slug": "hyundai-verna",
+    "name": "Hyundai Verna",
+    "brand": "Hyundai",
+    "category": "sedan",
+    "tagline": "A great vehicle",
+    "description": "Hyundai Verna",
+    "images": [
+      "/uploads/vehicle-1784827969745-346796270.jpg"
+    ],
+    "specs": {
+      "seatingCapacity": 5,
+      "transmission": "Manual",
+      "fuelType": "Petrol",
+      "airbags": 2,
+      "engineCapacity": "1.5L",
+      "power": "100 BHP",
+      "mileage": "15 km/l",
+      "bootSpace": "400 L",
+      "groundClearance": "170 mm",
+      "driveType": "FWD"
+    },
+    "features": {
+      "safety": [],
+      "comfort": [],
+      "technology": [],
+      "exterior": []
+    },
+    "pricing": {
+      "perDay": 3000,
+      "perWeek": 18000,
+      "perMonth": 60000,
+      "securityDeposit": 5000,
+      "excessKmCharge": 10,
+      "freeKmPerDay": 250
+    },
+    "policies": {
+      "fuelPolicy": "Same-to-same fuel level",
+      "insuranceIncluded": true,
+      "insuranceDetails": "Basic included",
+      "cancellationPolicy": "Free up to 24h",
+      "lateFeePerHour": 300,
+      "minimumAge": 21,
+      "documentsRequired": [
+        "License",
+        "ID"
+      ]
+    },
+    "rating": 5,
+    "reviewCount": 0,
+    "isPopular": false,
+    "isNew": true,
+    "year": 2026
+  },
+  {
+    "id": "v1784828093419",
+    "slug": "maruti-fronx",
+    "name": "Maruti Fronx",
+    "brand": "Maruti",
+    "category": "suv",
+    "tagline": "A great vehicle",
+    "description": "Maruti Fronx",
+    "images": [
+      "/uploads/vehicle-1784828093402-90506083.jpg"
+    ],
+    "specs": {
+      "seatingCapacity": 5,
+      "transmission": "Manual",
+      "fuelType": "Petrol",
+      "airbags": 2,
+      "engineCapacity": "1.5L",
+      "power": "100 BHP",
+      "mileage": "15 km/l",
+      "bootSpace": "400 L",
+      "groundClearance": "170 mm",
+      "driveType": "FWD"
+    },
+    "features": {
+      "safety": [],
+      "comfort": [],
+      "technology": [],
+      "exterior": []
+    },
+    "pricing": {
+      "perDay": 3000,
+      "perWeek": 18000,
+      "perMonth": 60000,
+      "securityDeposit": 5000,
+      "excessKmCharge": 10,
+      "freeKmPerDay": 250
+    },
+    "policies": {
+      "fuelPolicy": "Same-to-same fuel level",
+      "insuranceIncluded": true,
+      "insuranceDetails": "Basic included",
+      "cancellationPolicy": "Free up to 24h",
+      "lateFeePerHour": 300,
+      "minimumAge": 21,
+      "documentsRequired": [
+        "License",
+        "ID"
+      ]
+    },
+    "rating": 5,
+    "reviewCount": 0,
+    "isPopular": false,
+    "isNew": true,
+    "year": 2026
+  },
+  {
+    "id": "v1784828269182",
+    "slug": "audi-q3-for-weeding",
+    "name": "Audi Q3 for weeding",
+    "brand": "Audi",
+    "category": "luxury",
+    "tagline": "A great vehicle",
+    "description": "Audi Q3",
+    "images": [
+      "/uploads/vehicle-1784828269170-504174686.JPG"
+    ],
+    "specs": {
+      "seatingCapacity": 5,
+      "transmission": "Automatic",
+      "fuelType": "Petrol",
+      "airbags": 2,
+      "engineCapacity": "1.5L",
+      "power": "100 BHP",
+      "mileage": "15 km/l",
+      "bootSpace": "400 L",
+      "groundClearance": "170 mm",
+      "driveType": "FWD"
+    },
+    "features": {
+      "safety": [],
+      "comfort": [],
+      "technology": [],
+      "exterior": []
+    },
+    "pricing": {
+      "perDay": 10000,
+      "perWeek": 60000,
+      "perMonth": 200000,
+      "securityDeposit": 5000,
+      "excessKmCharge": 10,
+      "freeKmPerDay": 250
+    },
+    "policies": {
+      "fuelPolicy": "Same-to-same fuel level",
+      "insuranceIncluded": true,
+      "insuranceDetails": "Basic included",
+      "cancellationPolicy": "Free up to 24h",
+      "lateFeePerHour": 300,
+      "minimumAge": 21,
+      "documentsRequired": [
+        "License",
+        "ID"
+      ]
+    },
+    "rating": 5,
+    "reviewCount": 0,
+    "isPopular": false,
+    "isNew": true,
+    "year": 2026
+  },
+  {
+    "id": "v1784828467972",
+    "slug": "mahindra-s-xuv-700",
+    "name": "Mahindra’s XUV 700",
+    "brand": "Mahindra",
+    "category": "suv",
+    "tagline": "A great vehicle",
+    "description": "Mahindra’s XUV 700",
+    "images": [
+      "/uploads/vehicle-1784828467917-254359465.JPG"
+    ],
+    "specs": {
+      "seatingCapacity": 7,
+      "transmission": "Manual",
+      "fuelType": "Diesel",
+      "airbags": 2,
+      "engineCapacity": "1.5L",
+      "power": "100 BHP",
+      "mileage": "15 km/l",
+      "bootSpace": "400 L",
+      "groundClearance": "170 mm",
+      "driveType": "FWD"
+    },
+    "features": {
+      "safety": [],
+      "comfort": [],
+      "technology": [],
+      "exterior": []
+    },
+    "pricing": {
+      "perDay": 6000,
+      "perWeek": 36000,
+      "perMonth": 120000,
+      "securityDeposit": 5000,
+      "excessKmCharge": 10,
+      "freeKmPerDay": 250
+    },
+    "policies": {
+      "fuelPolicy": "Same-to-same fuel level",
+      "insuranceIncluded": true,
+      "insuranceDetails": "Basic included",
+      "cancellationPolicy": "Free up to 24h",
+      "lateFeePerHour": 300,
+      "minimumAge": 21,
+      "documentsRequired": [
+        "License",
+        "ID"
+      ]
+    },
+    "rating": 5,
+    "reviewCount": 0,
+    "isPopular": false,
+    "isNew": true,
+    "year": 2026
+  },
+  {
+    "id": "v1784828598736",
+    "slug": "bmw-220i",
+    "name": "BMW 220i",
+    "brand": "BMW",
+    "category": "suv",
+    "tagline": "A great vehicle",
+    "description": "BMW 220i",
+    "images": [
+      "/uploads/vehicle-1784828598716-80967406.JPG"
+    ],
+    "specs": {
+      "seatingCapacity": 5,
+      "transmission": "Automatic",
+      "fuelType": "Petrol",
+      "airbags": 2,
+      "engineCapacity": "1.5L",
+      "power": "100 BHP",
+      "mileage": "15 km/l",
+      "bootSpace": "400 L",
+      "groundClearance": "170 mm",
+      "driveType": "FWD"
+    },
+    "features": {
+      "safety": [],
+      "comfort": [],
+      "technology": [],
+      "exterior": []
+    },
+    "pricing": {
+      "perDay": 15000,
+      "perWeek": 90000,
+      "perMonth": 300000,
+      "securityDeposit": 5000,
+      "excessKmCharge": 10,
+      "freeKmPerDay": 250
+    },
+    "policies": {
+      "fuelPolicy": "Same-to-same fuel level",
+      "insuranceIncluded": true,
+      "insuranceDetails": "Basic included",
+      "cancellationPolicy": "Free up to 24h",
+      "lateFeePerHour": 300,
+      "minimumAge": 21,
+      "documentsRequired": [
+        "License",
+        "ID"
+      ]
+    },
+    "rating": 5,
+    "reviewCount": 0,
+    "isPopular": false,
+    "isNew": true,
+    "year": 2026
+  },
+  {
+    "id": "v1784828740293",
+    "slug": "mahindra-scorpio-n",
+    "name": "Mahindra Scorpio N Diesel",
+    "brand": "Mahindra",
+    "category": "suv",
+    "tagline": "A great vehicle",
+    "description": "Mahindra Scorpio N",
+    "images": [
+      "/uploads/vehicle-1784828740247-214872764.JPG"
+    ],
+    "specs": {
+      "seatingCapacity": 7,
+      "transmission": "Automatic",
+      "fuelType": "Diesel",
+      "airbags": 2,
+      "engineCapacity": "1.5L",
+      "power": "100 BHP",
+      "mileage": "15 km/l",
+      "bootSpace": "400 L",
+      "groundClearance": "170 mm",
+      "driveType": "FWD"
+    },
+    "features": {
+      "safety": [],
+      "comfort": [],
+      "technology": [],
+      "exterior": []
+    },
+    "pricing": {
+      "perDay": 5000,
+      "perWeek": 30000,
+      "perMonth": 100000,
+      "securityDeposit": 5000,
+      "excessKmCharge": 10,
+      "freeKmPerDay": 250
+    },
+    "policies": {
+      "fuelPolicy": "Same-to-same fuel level",
+      "insuranceIncluded": true,
+      "insuranceDetails": "Basic included",
+      "cancellationPolicy": "Free up to 24h",
+      "lateFeePerHour": 300,
+      "minimumAge": 21,
+      "documentsRequired": [
+        "License",
+        "ID"
+      ]
+    },
+    "rating": 5,
+    "reviewCount": 0,
+    "isPopular": false,
+    "isNew": true,
+    "year": 2026
+  },
+  {
+    "id": "v1784830333544",
+    "slug": "honda-city-white",
+    "name": "Honda City White",
+    "brand": "Honda",
+    "category": "sedan",
+    "tagline": "A great vehicle",
+    "description": "Honda City White",
+    "images": [
+      "/uploads/vehicle-1784830333528-591589329.jpg"
+    ],
+    "specs": {
+      "seatingCapacity": 5,
+      "transmission": "Manual",
+      "fuelType": "Petrol",
+      "airbags": 2,
+      "engineCapacity": "1.5L",
+      "power": "100 BHP",
+      "mileage": "15 km/l",
+      "bootSpace": "400 L",
+      "groundClearance": "170 mm",
+      "driveType": "FWD"
+    },
+    "features": {
+      "safety": [],
+      "comfort": [],
+      "technology": [],
+      "exterior": []
+    },
+    "pricing": {
+      "perDay": 2500,
+      "perWeek": 15000,
+      "perMonth": 50000,
+      "securityDeposit": 5000,
+      "excessKmCharge": 10,
+      "freeKmPerDay": 250
+    },
+    "policies": {
+      "fuelPolicy": "Same-to-same fuel level",
+      "insuranceIncluded": true,
+      "insuranceDetails": "Basic included",
+      "cancellationPolicy": "Free up to 24h",
+      "lateFeePerHour": 300,
+      "minimumAge": 21,
+      "documentsRequired": [
+        "License",
+        "ID"
+      ]
+    },
+    "rating": 5,
+    "reviewCount": 0,
+    "isPopular": false,
+    "isNew": true,
+    "year": 2026
+  },
+  {
+    "id": "v1784830516254",
+    "slug": "mahindra-thar-black",
+    "name": "Mahindra Thar Black",
+    "brand": "Mahindra",
+    "category": "suv",
+    "tagline": "A great vehicle",
+    "description": "Mahindra Thar Black",
+    "images": [
+      "/uploads/vehicle-1784830516243-743334466.jpg"
+    ],
+    "specs": {
+      "seatingCapacity": 4,
+      "transmission": "Manual",
+      "fuelType": "Diesel",
+      "airbags": 2,
+      "engineCapacity": "1.5L",
+      "power": "100 BHP",
+      "mileage": "15 km/l",
+      "bootSpace": "400 L",
+      "groundClearance": "170 mm",
+      "driveType": "FWD"
+    },
+    "features": {
+      "safety": [],
+      "comfort": [],
+      "technology": [],
+      "exterior": []
+    },
+    "pricing": {
+      "perDay": 4000,
+      "perWeek": 24000,
+      "perMonth": 80000,
+      "securityDeposit": 5000,
+      "excessKmCharge": 10,
+      "freeKmPerDay": 250
+    },
+    "policies": {
+      "fuelPolicy": "Same-to-same fuel level",
+      "insuranceIncluded": true,
+      "insuranceDetails": "Basic included",
+      "cancellationPolicy": "Free up to 24h",
+      "lateFeePerHour": 300,
+      "minimumAge": 21,
+      "documentsRequired": [
+        "License",
+        "ID"
+      ]
+    },
+    "rating": 5,
+    "reviewCount": 0,
+    "isPopular": false,
+    "isNew": true,
+    "year": 2026
+  },
+  {
+    "id": "v1784830619978",
+    "slug": "mahindra-thar-white",
+    "name": "Mahindra Thar White",
+    "brand": "Mahindra",
+    "category": "suv",
+    "tagline": "A great vehicle",
+    "description": "Mahindra Thar White",
+    "images": [
+      "/uploads/vehicle-1784830619961-464764282.jpg"
+    ],
+    "specs": {
+      "seatingCapacity": 4,
+      "transmission": "Manual",
+      "fuelType": "Diesel",
+      "airbags": 2,
+      "engineCapacity": "1.5L",
+      "power": "100 BHP",
+      "mileage": "15 km/l",
+      "bootSpace": "400 L",
+      "groundClearance": "170 mm",
+      "driveType": "FWD"
+    },
+    "features": {
+      "safety": [],
+      "comfort": [],
+      "technology": [],
+      "exterior": []
+    },
+    "pricing": {
+      "perDay": 4000,
+      "perWeek": 24000,
+      "perMonth": 80000,
+      "securityDeposit": 5000,
+      "excessKmCharge": 10,
+      "freeKmPerDay": 250
+    },
+    "policies": {
+      "fuelPolicy": "Same-to-same fuel level",
+      "insuranceIncluded": true,
+      "insuranceDetails": "Basic included",
+      "cancellationPolicy": "Free up to 24h",
+      "lateFeePerHour": 300,
+      "minimumAge": 21,
+      "documentsRequired": [
+        "License",
+        "ID"
+      ]
+    },
+    "rating": 5,
+    "reviewCount": 0,
+    "isPopular": true,
+    "isNew": true,
+    "year": 2026
+  },
+  {
+    "id": "v1784830806803",
+    "slug": "mahindra-scorpio-n-petrol",
+    "name": "Mahindra Scorpio N Petrol",
+    "brand": "Mahindra",
+    "category": "suv",
+    "tagline": "A great vehicle",
+    "description": "Mahindra Scorpio N Petrol",
+    "images": [
+      "/uploads/vehicle-1784830806792-803676250.JPG"
+    ],
+    "specs": {
+      "seatingCapacity": 7,
+      "transmission": "Manual",
+      "fuelType": "Petrol",
+      "airbags": 2,
+      "engineCapacity": "1.5L",
+      "power": "100 BHP",
+      "mileage": "15 km/l",
+      "bootSpace": "400 L",
+      "groundClearance": "170 mm",
+      "driveType": "FWD"
+    },
+    "features": {
+      "safety": [],
+      "comfort": [],
+      "technology": [],
+      "exterior": []
+    },
+    "pricing": {
+      "perDay": 5000,
+      "perWeek": 30000,
+      "perMonth": 100000,
+      "securityDeposit": 5000,
+      "excessKmCharge": 10,
+      "freeKmPerDay": 250
+    },
+    "policies": {
+      "fuelPolicy": "Same-to-same fuel level",
+      "insuranceIncluded": true,
+      "insuranceDetails": "Basic included",
+      "cancellationPolicy": "Free up to 24h",
+      "lateFeePerHour": 300,
+      "minimumAge": 21,
+      "documentsRequired": [
+        "License",
+        "ID"
+      ]
+    },
+    "rating": 5,
+    "reviewCount": 0,
+    "isPopular": true,
+    "isNew": true,
+    "year": 2026
+  }
+]
